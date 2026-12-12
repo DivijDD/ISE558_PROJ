@@ -1,0 +1,99 @@
+version: 2
+models:
+  - name: fact_tm_labor_billing
+    columns:
+      - name: billing_fact_key
+        tests:
+          - not_null
+          - unique
+      - name: work_month_date_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: consultant_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_consultant')
+              field: consultant_key
+      - name: deliverable_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_deliverable')
+              field: deliverable_key
+      - name: project_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_project')
+              field: project_key
+      - name: client_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_client')
+              field: client_key
+      - name: project_owning_business_unit_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_business_unit')
+              field: business_unit_key
+      - name: billing_title_id
+        tests:
+          - not_null
+      - name: actual_hours
+        tests:
+          - not_null
+      - name: billing_rate
+        tests:
+          - not_null
+      - name: labor_billing_amount
+        tests:
+          - not_null
+  - name: fact_project_expense
+    columns:
+      - name: expense_fact_key
+        tests:
+          - not_null
+          - unique
+      - name: expense_id
+        tests:
+          - not_null
+          - unique
+      - name: expense_date_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: project_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_project')
+              field: project_key
+      - name: deliverable_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_deliverable')
+              field: deliverable_key
+      - name: client_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_client')
+              field: client_key
+      - name: project_owning_business_unit_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_business_unit')
+              field: business_unit_key
+      - name: expense_amount
+        tests:
+          - not_null

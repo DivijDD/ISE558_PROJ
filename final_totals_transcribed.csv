@@ -1,0 +1,10 @@
+check_name,actual_value,provenance
+Completed months,12,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+Consultant versions,51,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+Distinct consultants,50,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+Labor rows,768,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+Labor hours,61127.8,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+Expense rows,151,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+Expense amount,407552,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+T&M billing rows,399,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export
+T&M billing amount,6037924.765,Manually transcribed from 04_december_final_totals.png; not a Snowflake CSV export

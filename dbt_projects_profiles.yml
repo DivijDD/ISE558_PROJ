@@ -1,0 +1,14 @@
+# Snowflake-native profile reconstructed from the working setup.
+# No password, user credential, private key, or token is included.
+# ACCOUNTADMIN is the role used for the observed run, not a grant to a reviewer.
+# For another environment use an appropriately authorized role and resources.
+consulting_elt:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: ACCOUNTADMIN
+      warehouse: ISE558_D3_WH
+      database: ISE558_D3
+      schema: MARTS
+      threads: 8

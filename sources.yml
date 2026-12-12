@@ -1,0 +1,19 @@
+version: 2
+sources:
+- name: raw
+  database: ISE558_D3
+  schema: RAW
+  tables:
+  - name: business_unit
+  - name: title
+  - name: consultant
+  - name: consultant_title_history
+  - name: project
+  - name: billing_rate
+  - name: deliverable
+  - name: deliverable_dep
+  - name: deliverable_plan_hours
+  - name: expense
+  - name: client_review
+  - name: consultant_deliverable_hours
+  - name: deliverable_qa_review
