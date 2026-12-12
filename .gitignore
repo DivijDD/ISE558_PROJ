@@ -1,0 +1,15 @@
+# Generated dbt output
+**/target/
+**/logs/
+**/dbt_packages/
+**/__pycache__/
+# Local credentials: native dbt_projects_profiles.yml has no credentials.
+profiles.yml
+.env
+.env.*
+*.pem
+*.p8
+*.key
+*.p12
+.DS_Store
+Thumbs.db

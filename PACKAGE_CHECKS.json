@@ -1,0 +1,14 @@
+{
+  "validation_kind": "offline static packaging checks, not a live dbt run",
+  "project_yaml_parsed": true,
+  "dbt_model_count": 18,
+  "snapshot_count": 1,
+  "resolved_ref_occurrences": 59,
+  "declared_source_tables": 13,
+  "monthly_combined_sql_files": 11,
+  "unmodified_user_screenshot_count": 5,
+  "source_rows_previously_roundtrip_verified": 15626,
+  "private_key_and_common_github_token_scan": "no matches",
+  "direct_workspace_export": false,
+  "live_reconstruction_execution": false
+}
